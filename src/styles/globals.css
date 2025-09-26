@@ -3,40 +3,45 @@
 :root {
   --font-size: 16px;
   
-  /* Modern Glass Morphism Design System */
+  /* Professional Design System - High Contrast */
   --background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  --background-overlay: rgba(255, 255, 255, 0.9);
-  --foreground: #1a1a2e;
+  --background-overlay: rgba(255, 255, 255, 0.98);
+  --foreground: #0f172a;
   
-  --card: rgba(255, 255, 255, 0.25);
-  --card-border: rgba(255, 255, 255, 0.18);
-  --card-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
-  --card-backdrop: blur(8px);
-  --card-foreground: #1a1a2e;
+  --card: rgba(255, 255, 255, 0.95);
+  --card-border: rgba(102, 126, 234, 0.25);
+  --card-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+  --card-backdrop: blur(16px);
+  --card-foreground: #0f172a;
   
-  --popover: rgba(255, 255, 255, 0.95);
-  --popover-foreground: #1a1a2e;
+  --popover: rgba(255, 255, 255, 0.98);
+  --popover-foreground: #0f172a;
   
-  --primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --primary: #667eea;
+  --primary-hover: #5a67d8;
+  --primary-active: #4c51bf;
   --primary-foreground: #ffffff;
-  --primary-shadow: 0 4px 15px 0 rgba(102, 126, 234, 0.75);
+  --primary-shadow: 0 4px 15px 0 rgba(102, 126, 234, 0.4);
   
-  --secondary: rgba(102, 126, 234, 0.1);
-  --secondary-foreground: #1a1a2e;
+  --secondary: rgba(102, 126, 234, 0.08);
+  --secondary-hover: rgba(102, 126, 234, 0.12);
+  --secondary-foreground: #374151;
   
-  --muted: rgba(255, 255, 255, 0.5);
+  --muted: rgba(248, 250, 252, 0.8);
   --muted-foreground: #64748b;
   
-  --accent: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  --accent: #667eea;
+  --accent-hover: #5a67d8;
   --accent-foreground: #ffffff;
   
-  --destructive: linear-gradient(135deg, #ff416c 0%, #ff4b2b 100%);
+  --destructive: #ef4444;
+  --destructive-hover: #dc2626;
   --destructive-foreground: #ffffff;
   
-  --border: rgba(255, 255, 255, 0.2);
-  --input: rgba(255, 255, 255, 0.1);
-  --input-background: rgba(255, 255, 255, 0.05);
-  --switch-background: rgba(255, 255, 255, 0.2);
+  --border: rgba(102, 126, 234, 0.2);
+  --input: rgba(255, 255, 255, 0.9);
+  --input-background: rgba(248, 250, 252, 0.8);
+  --switch-background: rgba(102, 126, 234, 0.1);
   
   --font-weight-medium: 600;
   --font-weight-normal: 400;
@@ -74,26 +79,29 @@
 }
 
 .dark {
-  /* Dark Mode Glass Cyberpunk Theme */
-  --background: linear-gradient(135deg, #0c0c0c 0%, #1a1a2e 100%);
-  --background-overlay: rgba(26, 26, 46, 0.95);
-  --foreground: #e2e8f0;
+  /* Professional Dark Theme */
+  --background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  --background-overlay: rgba(15, 23, 42, 0.98);
+  --foreground: #f1f5f9;
   
-  --card: rgba(30, 30, 60, 0.4);
-  --card-border: rgba(100, 255, 218, 0.2);
-  --card-shadow: 0 8px 32px 0 rgba(100, 255, 218, 0.15);
-  --card-backdrop: blur(12px);
-  --card-foreground: #e2e8f0;
+  --card: rgba(30, 41, 59, 0.95);
+  --card-border: rgba(100, 255, 218, 0.25);
+  --card-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.1);
+  --card-backdrop: blur(16px);
+  --card-foreground: #f1f5f9;
   
-  --popover: rgba(26, 26, 46, 0.95);
-  --popover-foreground: #e2e8f0;
+  --popover: rgba(30, 41, 59, 0.98);
+  --popover-foreground: #f1f5f9;
   
-  --primary: linear-gradient(135deg, #64ffda 0%, #00bcd4 100%);
-  --primary-foreground: #0c0c0c;
-  --primary-shadow: 0 4px 15px 0 rgba(100, 255, 218, 0.5);
+  --primary: #64ffda;
+  --primary-hover: #4fd1c7;
+  --primary-active: #26a69a;
+  --primary-foreground: #0f172a;
+  --primary-shadow: 0 4px 15px 0 rgba(100, 255, 218, 0.3);
   
-  --secondary: rgba(100, 255, 218, 0.1);
-  --secondary-foreground: #e2e8f0;
+  --secondary: rgba(100, 255, 218, 0.08);
+  --secondary-hover: rgba(100, 255, 218, 0.12);
+  --secondary-foreground: #cbd5e1;
   
   --muted: rgba(100, 255, 218, 0.05);
   --muted-foreground: #94a3b8;
@@ -321,10 +329,11 @@ html {
   .glass-card {
     background: var(--card);
     border: 1px solid var(--card-border);
-    box-shadow: var(--shadow-card);
+    box-shadow: var(--card-shadow);
     backdrop-filter: var(--card-backdrop);
-    border-radius: var(--radius-lg);
-    transition: var(--transition-all);
+    -webkit-backdrop-filter: var(--card-backdrop);
+    border-radius: 1rem;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     position: relative;
     overflow: hidden;
   }
@@ -336,31 +345,32 @@ html {
     left: 0;
     right: 0;
     height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.4), transparent);
-    opacity: 0.8;
+    background: linear-gradient(90deg, transparent, rgba(102, 126, 234, 0.6), transparent);
+    opacity: 1;
   }
   
   .glass-card:hover {
-    transform: translateY(-4px);
-    box-shadow: var(--shadow-elevated);
+    transform: translateY(-2px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04), 0 0 0 1px rgba(102, 126, 234, 0.3);
     border-color: rgba(102, 126, 234, 0.4);
   }
   
   .dark .glass-card:hover {
     border-color: rgba(100, 255, 218, 0.6);
-    box-shadow: var(--shadow-elevated), var(--glow-primary);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.1), 0 0 20px rgba(100, 255, 218, 0.2);
   }
   
   .premium-button {
-    background: var(--primary);
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-hover) 100%);
     color: var(--primary-foreground);
     border: none;
-    border-radius: var(--radius-md);
-    box-shadow: var(--shadow-button);
-    transition: var(--transition-bounce);
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 15px 0 rgba(102, 126, 234, 0.4);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     position: relative;
     overflow: hidden;
     font-weight: 600;
+    border: 1px solid rgba(102, 126, 234, 0.3);
   }
   
   .premium-button::before {
@@ -370,8 +380,8 @@ html {
     left: -100%;
     width: 100%;
     height: 100%;
-    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
-    transition: left 0.5s;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.6s;
   }
   
   .premium-button:hover::before {
@@ -379,12 +389,79 @@ html {
   }
   
   .premium-button:hover {
-    transform: translateY(-2px) scale(1.02);
-    box-shadow: var(--shadow-button), var(--glow-primary);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px 0 rgba(102, 126, 234, 0.5), 0 0 0 1px rgba(102, 126, 234, 0.4);
+    background: linear-gradient(135deg, var(--primary-hover) 0%, var(--primary-active) 100%);
   }
   
   .premium-button:active {
     transform: translateY(0) scale(0.98);
+    box-shadow: 0 4px 15px 0 rgba(102, 126, 234, 0.6);
+  }
+  
+  /* Professional Widget Styles */
+  .widget-container {
+    position: relative;
+    background: var(--card);
+    border: 2px solid var(--card-border);
+    border-radius: 1.5rem;
+    box-shadow: 
+      0 20px 25px -5px rgba(0, 0, 0, 0.1), 
+      0 10px 10px -5px rgba(0, 0, 0, 0.04),
+      0 0 0 1px rgba(102, 126, 234, 0.05);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+  }
+  
+  .widget-container:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 
+      0 25px 50px -12px rgba(0, 0, 0, 0.15),
+      0 0 0 1px rgba(102, 126, 234, 0.2),
+      0 0 20px rgba(102, 126, 234, 0.1);
+  }
+  
+  .widget-button {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-hover) 100%);
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    border-radius: 0.75rem;
+    box-shadow: 
+      0 4px 15px rgba(102, 126, 234, 0.3),
+      inset 0 1px 0 rgba(255, 255, 255, 0.2);
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    color: var(--primary-foreground);
+  }
+  
+  .widget-button:hover {
+    transform: translateY(-2px) scale(1.05);
+    box-shadow: 
+      0 8px 25px rgba(102, 126, 234, 0.4),
+      inset 0 1px 0 rgba(255, 255, 255, 0.3),
+      0 0 0 3px rgba(102, 126, 234, 0.2);
+    background: linear-gradient(135deg, var(--primary-hover) 0%, var(--primary-active) 100%);
+  }
+  
+  .widget-button:active {
+    transform: translateY(0) scale(0.98);
+    box-shadow: 
+      0 4px 15px rgba(102, 126, 234, 0.5),
+      inset 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .widget-artwork {
+    border-radius: 1rem;
+    box-shadow: 
+      0 10px 25px rgba(0, 0, 0, 0.15),
+      0 0 0 1px rgba(255, 255, 255, 0.1);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    overflow: hidden;
+  }
+  
+  .widget-artwork:hover {
+    transform: scale(1.05);
+    box-shadow: 
+      0 15px 35px rgba(0, 0, 0, 0.2),
+      0 0 0 2px rgba(102, 126, 234, 0.3);
   }
   
   .neon-border {
